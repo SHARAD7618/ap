@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* Photo tile styles used by src/App.jsx */
+.phay{
+  display: flex;
+  height: 30;
+  width: 30;
+  
+}
+
